@@ -1,0 +1,49 @@
+.cartItem{
+    display: flex;
+    justify-content: space-between;
+    font-size: 2em;
+    align-items: center;
+    padding-left: 20px;
+    border-radius: 10px;
+}
+.cartItem input{
+    height: 50px;
+    width: 35px;
+    font-size: 1em;
+    border: 1px solid black;
+    border-radius: 10px;
+    color: black;
+    padding: 0 20px 0 20px;
+    text-align: center;
+}
+.cartItem img {
+    height: 150px;
+    width: 150px;
+    flex-shrink: 0;
+    object-fit: cover;
+    display: block;
+    padding: 30px;
+}
+.cartItem .pricePerProduct, .cartItem .totalPrice{
+    width: 100px;
+    text-align: center;
+    flex-shrink: 0;
+}
+.cartItem .name {
+  width: 200px; 
+}
+.removeFromCartBTN{
+    background-color: black;
+    color: white;
+    padding: 5px;
+    height: 30px;
+    cursor: pointer;
+    margin-right: 35px;
+}
+.decrease-increase-quantity{
+    font-size: 1em;
+    border: none;
+    cursor: pointer;
+    padding: 0;
+    background-color: transparent;
+}
