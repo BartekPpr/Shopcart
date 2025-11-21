@@ -1,5 +1,5 @@
 import "../css/Home.css";
-import { Products, type Product } from "../components/Products";
+import { Products } from "../components/Products";
 import { useCart } from "../context/CartContext";
 
 export function Home() {
